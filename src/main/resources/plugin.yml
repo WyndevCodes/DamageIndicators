@@ -1,0 +1,16 @@
+name: DamageIndicators
+version: '1.0'
+main: me.wyndev.damageIndicators.DamageIndicators
+api-version: '1.21'
+prefix: DamageIndicators
+authors: [ Wyndev ]
+description: A paper plugin built on FancyHolograms that adds mob health nametags and damage indicators (soon)!
+depend:
+  - FancyHolograms
+softdepend:
+  - MythicMobs
+commands:
+  damageindicators:
+    aliases: [di, indicators]
+    usage: /damageindicators ...
+    description: The main command for the Damage Indicators plugin!

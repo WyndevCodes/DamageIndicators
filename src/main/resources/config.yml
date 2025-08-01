@@ -1,0 +1,54 @@
+# Plugin prefix, can use MiniMessage formatting here
+prefix: "<gold>[DamageIndicators] <gray>"
+
+# Command permission
+command-permission: "damageindicators.command"
+
+# mob health bar format
+mob-health-indicator:
+
+  # should a mob health indicator appear above a mob's custom name?
+  enabled: true
+
+  # display scale of the health indicator
+  hologram-scale: 1
+
+  # number of blocks away that the health bar can be seen
+  hologram-visibility-distance: 32
+
+  # options for a health bar format, e.g. [xxxxxxxx]
+  bar-format:
+    # should the bar format be enabled?
+    enabled: false
+    # if the bar format is enabled, all of these characters will be replaced
+    # in the regular format section with the bar options defined below
+    bar-replacement: "|"
+
+    # bar customization options
+    full-health-bar: "<red>|"
+    empty-health-bar: "<gray>|"
+
+  # mob health indicator format. Adventure formatting can be used. Valid placeholders are:
+  # {health} - mob health
+  # {max_health} - mob max health
+  # {name} - Formatted name of this mob
+  # {level} - MythicMobs level of this mob, if MythicMobs is enabled
+  format:
+    - "{name}"
+    - "<red>{health}<gray>/<red>{max_health} Health"
+    # disabled bar format:
+#    - "<dark_gray>[||||||||||||||||<dark_gray>]
+
+  # how should numbers be formatted? Options are:
+  # - COMMAS: 1,000.0
+  # - BIG: 1k
+  # - RAW: 1000.0
+  number-format: COMMAS
+
+  # list of worlds where indicators are allowed. Leave blank to disable!
+  whitelisted-worlds:
+    - "Combat"
+
+  # if MythicMobs is enabled, which mobs should the health bar be added for?
+  # leave blank to have the bar apply to all mobs!
+  whitelisted-mythic-mobs: []
